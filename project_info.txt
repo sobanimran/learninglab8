@@ -1,2 +1,2 @@
-Project Name: Student Management System
-Project Status: third stafe
+Project Name: Student Management System in SCD lab
+Project Status: Staging stage
